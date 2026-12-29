@@ -51,7 +51,6 @@ Diese Addons bekommen Fehlerkorrekturen und kleine Verbesserungen.
 | :---: | --- | --- | --- |
 | <img src="logos/questkompass.webp" width="32" height="32" alt=""> | **Questkompass** | Ruhige Questliste neben der Minikarte, mit Kompasspfeilen und Questbuch. | [CurseForge](https://www.curseforge.com/projects/1785214) · [Code](https://github.com/foreverui-dev/questkompass) |
 | <img src="logos/forever-gather.webp" width="32" height="32" alt=""> | **Forever Harvest** | Merkt sich Kräuter, Erze und Schätze und zeigt sie auf Welt- und Minikarte. | [CurseForge](https://www.curseforge.com/projects/1793840) · [Code](https://github.com/foreverui-dev/forever-gather) |
-| <img src="logos/forever-roster.webp" width="32" height="32" alt=""> | **Forever Roster** | Alle eigenen Charaktere auf einen Blick: Taschen, Bank, Post, Gold, Berufe und Ruf. | [Webseite](https://foreverui.de/addons/forever-roster/) |
 
 Die **Kampfchronik** ruht gerade, bis die drei Fokus-Addons fertig sind.
 
